@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Árlista - Piroforán Kft.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="contact-info">
+                <span><i class="fa-solid fa-location-dot"></i> 4025 Debrecen, Nyugati utca 5-7.</span>
+            </div>
+            <div class="contact-info">
+                <span><i class="fa-solid fa-phone"></i> +36 30 555 8127, +36 30 690 4998</span>
+                <span><i class="fa-solid fa-envelope"></i> piroforan@gmail.com</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <a href="index.html" style="text-decoration:none; display:flex; align-items:center; gap:12px;">
+                    <div class="logo-text">
+                        <h1>PIROFORÁN</h1>
+                        <span>KFT.</span>
+                    </div>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">CÉGÜNKRŐL</a></li>
+                <li class="dropdown">
+                    <a href="#" class="active">SZOLGÁLTATÁSAINK <i class="fa-solid fa-chevron-down nav-arrow"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="karbantartas.html">Tűzvédelmi felszerelések ellenőrzése, karbantartása</a></li>
+                        <li><a href="arlista.html">Árlista</a></li>
+                        <li><a href="szakerto.html">Tűzvédelmi szakértő szolgáltatás</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="termekek.html">TERMÉKEINK <i class="fa-solid fa-chevron-down nav-arrow"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="termekek.html?cat=extinguishers">Tűzoltó készülékek</a></li>
+                        <li><a href="termekek.html?cat=signs">Tűzvédelmi táblák</a></li>
+                        <li><a href="termekek.html?cat=hoses">Tömlők, szerelvények</a></li>
+                        <li><a href="termekek.html?cat=accessories">Egyéb felszerelések</a></li>
+                    </ul>
+                </li>
+                <li><a href="kapcsolat.html">KAPCSOLAT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h2>Szolgáltatásaink <span>árlistája</span></h2>
+            <p class="page-header-sub">Az áraink Forintban értendőek · Kiszállási díjat nem tartalmazza</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container subpage-content">
+
+        <!-- Kiszállási díj info -->
+        <div class="price-info-card">
+            <div class="price-info-icon"><i class="fa-solid fa-truck"></i></div>
+            <div>
+                <h4>Kiszállási díj</h4>
+                <ul class="price-info-list">
+                    <li>Kiszállási díj: <strong>150 Ft/km</strong></li>
+                    <li>Kiszállási díj Debrecen területén belül: <strong>8 000 Ft + ÁFA</strong></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 1. Tűzoltó készülékek alapkarbantartás -->
+        <section class="price-section">
+            <div class="price-section-header">
+                <div class="price-section-icon"><i class="fa-solid fa-fire-extinguisher"></i></div>
+                <h3>Tűzoltó készülékek alapkarbantartás Ft/db</h3>
+            </div>
+            <div class="price-table-wrap">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Megnevezés</th>
+                            <th>Nettó</th>
+                            <th>ÁFA</th>
+                            <th>Bruttó</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> Műhelyben</td>
+                            <td class="price-cell">1 575 Ft</td>
+                            <td class="price-cell">425 Ft</td>
+                            <td class="price-cell price-highlight">2 000 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> Helyszínen 1–15 db</td>
+                            <td class="price-cell">1 575 Ft</td>
+                            <td class="price-cell">425 Ft</td>
+                            <td class="price-cell price-highlight">2 000 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> Helyszínen 15–40 db</td>
+                            <td class="price-cell">1 290 Ft</td>
+                            <td class="price-cell">348 Ft</td>
+                            <td class="price-cell price-highlight">1 638 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> Helyszínen 40 db fölött</td>
+                            <td class="price-cell">800 Ft</td>
+                            <td class="price-cell">216 Ft</td>
+                            <td class="price-cell price-highlight">1 016 Ft</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 2. Tűzoltó készülékek közép karbantartása -->
+        <section class="price-section">
+            <div class="price-section-header">
+                <div class="price-section-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                <h3>Tűzoltó készülékek közép karbantartása Ft/db</h3>
+            </div>
+            <div class="price-table-wrap">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Megnevezés</th>
+                            <th>Nettó</th>
+                            <th>ÁFA</th>
+                            <th>Bruttó</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 1–2 kg ABC por</td>
+                            <td class="price-cell">3 000 Ft</td>
+                            <td class="price-cell">810 Ft</td>
+                            <td class="price-cell price-highlight">3 810 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 3–6 kg ABC por</td>
+                            <td class="price-cell">5 100 Ft</td>
+                            <td class="price-cell">1 377 Ft</td>
+                            <td class="price-cell price-highlight">6 477 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 12 kg ABC por</td>
+                            <td class="price-cell">6 600 Ft</td>
+                            <td class="price-cell">1 782 Ft</td>
+                            <td class="price-cell price-highlight">8 382 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 50 kg ABC por</td>
+                            <td class="price-cell">30 000 Ft</td>
+                            <td class="price-cell">8 100 Ft</td>
+                            <td class="price-cell price-highlight">38 100 Ft</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 3. Tűzoltó készülékek teljes karbantartása -->
+        <section class="price-section">
+            <div class="price-section-header">
+                <div class="price-section-icon"><i class="fa-solid fa-gears"></i></div>
+                <h3>Tűzoltó készülékek teljes karbantartása Ft/db</h3>
+            </div>
+            <div class="price-table-wrap">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Megnevezés</th>
+                            <th>Nettó</th>
+                            <th>ÁFA</th>
+                            <th>Bruttó</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 1–2 kg ABC por</td>
+                            <td class="price-cell">3 500 Ft</td>
+                            <td class="price-cell">945 Ft</td>
+                            <td class="price-cell price-highlight">4 445 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 3–6 kg ABC por</td>
+                            <td class="price-cell">6 000 Ft</td>
+                            <td class="price-cell">1 620 Ft</td>
+                            <td class="price-cell price-highlight">7 620 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 12 kg ABC por</td>
+                            <td class="price-cell">9 000 Ft</td>
+                            <td class="price-cell">2 430 Ft</td>
+                            <td class="price-cell price-highlight">11 430 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 50 kg ABC por</td>
+                            <td class="price-cell">35 000 Ft</td>
+                            <td class="price-cell">9 450 Ft</td>
+                            <td class="price-cell price-highlight">44 450 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 2 kg CO₂</td>
+                            <td class="price-cell">7 150 Ft</td>
+                            <td class="price-cell">1 931 Ft</td>
+                            <td class="price-cell price-highlight">9 081 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 5 kg CO₂</td>
+                            <td class="price-cell">9 000 Ft</td>
+                            <td class="price-cell">2 430 Ft</td>
+                            <td class="price-cell price-highlight">11 430 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 20 kg CO₂</td>
+                            <td class="price-cell">16 500 Ft</td>
+                            <td class="price-cell">4 455 Ft</td>
+                            <td class="price-cell price-highlight">20 955 Ft</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 4. Tűzoltó készülékek töltése porral -->
+        <section class="price-section">
+            <div class="price-section-header">
+                <div class="price-section-icon"><i class="fa-solid fa-fill-drip"></i></div>
+                <h3>Tűzoltó készülékek töltése porral Ft/db</h3>
+            </div>
+            <div class="price-table-wrap">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Megnevezés</th>
+                            <th>Nettó</th>
+                            <th>ÁFA</th>
+                            <th>Bruttó</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 1–2 kg ABC por</td>
+                            <td class="price-cell">3 000 Ft</td>
+                            <td class="price-cell">810 Ft</td>
+                            <td class="price-cell price-highlight">3 810 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 3–4 kg ABC por</td>
+                            <td class="price-cell">4 950 Ft</td>
+                            <td class="price-cell">1 337 Ft</td>
+                            <td class="price-cell price-highlight">6 287 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 6 kg ABC por</td>
+                            <td class="price-cell">6 000 Ft</td>
+                            <td class="price-cell">1 620 Ft</td>
+                            <td class="price-cell price-highlight">7 620 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 12 kg ABC por</td>
+                            <td class="price-cell">10 000 Ft</td>
+                            <td class="price-cell">2 700 Ft</td>
+                            <td class="price-cell price-highlight">12 700 Ft</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 5. Tűzoltó készülékek töltése gázzal -->
+        <section class="price-section">
+            <div class="price-section-header">
+                <div class="price-section-icon"><i class="fa-solid fa-wind"></i></div>
+                <h3>Tűzoltó készülékek töltése gázzal Ft/db</h3>
+            </div>
+            <div class="price-table-wrap">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Megnevezés</th>
+                            <th>Nettó</th>
+                            <th>ÁFA</th>
+                            <th>Bruttó</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> ABC por</td>
+                            <td class="price-cell">3 000 Ft</td>
+                            <td class="price-cell">810 Ft</td>
+                            <td class="price-cell price-highlight">3 810 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 2 kg CO₂</td>
+                            <td class="price-cell">6 050 Ft</td>
+                            <td class="price-cell">1 634 Ft</td>
+                            <td class="price-cell price-highlight">6 985 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 5 kg CO₂</td>
+                            <td class="price-cell">14 000 Ft</td>
+                            <td class="price-cell">3 780 Ft</td>
+                            <td class="price-cell price-highlight">17 780 Ft</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 6. Tűzgátló ajtó felülvizsgálat -->
+        <section class="price-section">
+            <div class="price-section-header">
+                <div class="price-section-icon"><i class="fa-solid fa-door-closed"></i></div>
+                <h3>Tűzgátló ajtó felülvizsgálat</h3>
+            </div>
+            <div class="price-table-wrap">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Megnevezés</th>
+                            <th>Nettó</th>
+                            <th>ÁFA</th>
+                            <th>Bruttó</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> Tűzgátló ajtó</td>
+                            <td class="price-cell">1 140 Ft</td>
+                            <td class="price-cell">308 Ft</td>
+                            <td class="price-cell price-highlight">1 448 Ft</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 7. Vízforrás felülvizsgálat -->
+        <section class="price-section">
+            <div class="price-section-header">
+                <div class="price-section-icon"><i class="fa-solid fa-faucet-drip"></i></div>
+                <h3>Vízforrás felülvizsgálat — Föld alatti, föld feletti tűzcsap, fali tűzcsap Ft/db</h3>
+            </div>
+            <div class="price-table-wrap">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Megnevezés</th>
+                            <th>Nettó</th>
+                            <th>ÁFA</th>
+                            <th>Bruttó</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> Tűzcsap</td>
+                            <td class="price-cell">3 500 Ft</td>
+                            <td class="price-cell">945 Ft</td>
+                            <td class="price-cell price-highlight">4 445 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> Vízhozam mérés fali tűzcsap esetén és jegyzőkönyv</td>
+                            <td class="price-cell">10 000 Ft</td>
+                            <td class="price-cell">2 700 Ft</td>
+                            <td class="price-cell price-highlight">12 700 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> Vízhozam mérés föld alatti, föld feletti tűzcsap esetén és jegyzőkönyv</td>
+                            <td class="price-cell">20 000 Ft</td>
+                            <td class="price-cell">5 400 Ft</td>
+                            <td class="price-cell price-highlight">25 400 Ft</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 8. Tömlő, állványcső nyomáspróba -->
+        <section class="price-section">
+            <div class="price-section-header">
+                <div class="price-section-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                <h3>Tömlő, állványcső nyomáspróbája Ft/db</h3>
+            </div>
+            <div class="price-table-wrap">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Megnevezés</th>
+                            <th>Nettó</th>
+                            <th>ÁFA</th>
+                            <th>Bruttó</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 52 mm-ig</td>
+                            <td class="price-cell">3 500 Ft</td>
+                            <td class="price-cell">945 Ft</td>
+                            <td class="price-cell price-highlight">4 445 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> 75 mm-es</td>
+                            <td class="price-cell">3 900 Ft</td>
+                            <td class="price-cell">1 053 Ft</td>
+                            <td class="price-cell price-highlight">4 953 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> Állványcső</td>
+                            <td class="price-cell">3 500 Ft</td>
+                            <td class="price-cell">945 Ft</td>
+                            <td class="price-cell price-highlight">4 445 Ft</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 9. Tűzi víztározó ellenőrzés -->
+        <section class="price-section">
+            <div class="price-section-header">
+                <div class="price-section-icon"><i class="fa-solid fa-water"></i></div>
+                <h3>Tűzi víztározó ellenőrzés Ft/alkalom</h3>
+            </div>
+            <div class="price-table-wrap">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Megnevezés</th>
+                            <th>Nettó</th>
+                            <th>ÁFA</th>
+                            <th>Bruttó</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> Szíváspróba</td>
+                            <td class="price-cell">30 000 Ft</td>
+                            <td class="price-cell">8 100 Ft</td>
+                            <td class="price-cell price-highlight">38 100 Ft</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> Nyomáspróba</td>
+                            <td class="price-cell">50 000 Ft</td>
+                            <td class="price-cell">13 500 Ft</td>
+                            <td class="price-cell price-highlight">63 500 Ft</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Karbantartási időszakok info -->
+        <section class="price-section">
+            <div class="price-section-header">
+                <div class="price-section-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                <h3>Tűzoltó készülék karbantartási időszakok</h3>
+            </div>
+            <div class="price-table-wrap">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Típus</th>
+                            <th>Alap&shy;karbantartás</th>
+                            <th>Közép karbantartás</th>
+                            <th>Teljes karbantartás</th>
+                            <th>Készülék élettartalma</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> Porral, habbal és vízzel oltó</td>
+                            <td class="price-cell">1 év</td>
+                            <td class="price-cell">5 és 15 év</td>
+                            <td class="price-cell">10 év</td>
+                            <td class="price-cell price-highlight">20 év</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fa-solid fa-check-circle row-icon"></i> CO₂</td>
+                            <td class="price-cell">1 év</td>
+                            <td class="price-cell">—</td>
+                            <td class="price-cell">10 év</td>
+                            <td class="price-cell price-highlight">Műszaki követelmények szerint</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Karbantartás lépései -->
+        <div class="price-info-card" style="margin-top: 48px;">
+            <div class="price-info-icon"><i class="fa-solid fa-list-check"></i></div>
+            <div>
+                <h4>A Karbantartás Lépései</h4>
+                <ul class="price-info-list">
+                    <li><strong>Negyedéves üzemeltetői ellenőrzés:</strong> A készülék vizuális ellenőrzése, plombák, nyomásjelzők, használati utasítás meglétének és olvashatóságának ellenőrzése.</li>
+                    <li><strong>Alapkarbantartás:</strong> A készülék külső vizsgálata, plombák ellenőrzése, tisztítás, címkézés, és a nyomásellenőrzés elvégzése, valamint a felülvizsgálat dokumentálása az Üzemeltetési Naplóban.</li>
+                    <li><strong>Középkarbantartás:</strong> Az alapkarbantartás mellett a készülék szakműhelyben történő szétszerelése, az oltóanyag minőségének ellenőrzése és a belső szerelvények vizsgálata.</li>
+                    <li><strong>Teljes körű karbantartás:</strong> A készülék szakműhelyben történő szétszerelése, a nyomáspróbák elvégzése, az oltóanyag és más alkatrészek megfelelősségi vizsgálata a vonatkozó előírások szerint, valamint az eszköz teljes újra ellenőrzése.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Fontos info -->
+        <div class="price-info-card">
+            <div class="price-info-icon"><i class="fa-solid fa-circle-info"></i></div>
+            <div>
+                <h4>Fontos tudnivalók</h4>
+                <ul class="price-info-list">
+                    <li>Az áraink Forintban értendőek.</li>
+                    <li>A jogszabály szerint minden készenlétben tartott tűzoltó készüléken évente karbantartást, felülvizsgálatot, hitelesítést kell végezni, a tűzcsapokon pedig évente.</li>
+                    <li>Az időszakos karbantartás biztosítja, hogy egy tűz esetén azonnal és megfelelő hatékonysággal működjenek a berendezések.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="price-cta">
+            <h3>Kérjen egyedi árajánlatot!</h3>
+            <p>Nagyobb volumen, rendszeres megbízás vagy speciális igény esetén keressen minket bizalommal.</p>
+            <a href="index.html" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Kapcsolatfelvétel</a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                </i> Piroforán Kft.
+            </div>
+            <p>&copy; 2026 Feigl Gergő & Piroforán Kft. Minden jog fenntartva.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

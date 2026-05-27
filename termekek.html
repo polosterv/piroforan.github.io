@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termékeink - Piroforán Kft.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="contact-info">
+                <span><i class="fa-solid fa-location-dot"></i> 4025 Debrecen, Nyugati utca 5-7.</span>
+            </div>
+            <div class="contact-info">
+                <span><i class="fa-solid fa-phone"></i> +36 30 555 8127, +36 30 690 4998</span>
+                <span><i class="fa-solid fa-envelope"></i> piroforan@gmail.com</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <a href="index.html" style="text-decoration:none; display:flex; align-items:center; gap:12px;">
+                    <div class="logo-text">
+                        <h1>PIROFORÁN</h1>
+                        <span>KFT.</span>
+                    </div>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">CÉGÜNKRŐL</a></li>
+                <li class="dropdown">
+                    <a href="#" class="active">SZOLGÁLTATÁSAINK <i class="fa-solid fa-chevron-down nav-arrow"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="karbantartas.html">Tűzvédelmi felszerelések ellenőrzése, karbantartása</a></li>
+                        <li><a href="arlista.html">Árlista</a></li>
+                        <li><a href="szakerto.html">Tűzvédelmi szakértő szolgáltatás</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="termekek.html" class="active">TERMÉKEINK <i class="fa-solid fa-chevron-down nav-arrow"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="termekek.html?cat=extinguishers">Tűzoltó készülékek</a></li>
+                        <li><a href="termekek.html?cat=signs">Tűzvédelmi táblák</a></li>
+                        <li><a href="termekek.html?cat=hoses">Tömlők, szerelvények</a></li>
+                        <li><a href="termekek.html?cat=accessories">Egyéb felszerelések</a></li>
+                    </ul>
+                </li>
+                <li><a href="kapcsolat.html">KAPCSOLAT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h2>Termékeink <span>és eszközeink</span></h2>
+            <p class="page-header-sub">Tájékoztató jellegű termékkatalógus · Kérjen egyedi ajánlatot munkatársainktól</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container subpage-content">
+        
+        <div class="catalog-layout">
+            <!-- Sidebar Filters -->
+            <aside class="catalog-sidebar">
+                <h3>Kategóriák</h3>
+                <ul class="filter-menu">
+                    <li>
+                        <button class="filter-btn active" data-filter="all">
+                            <i class="fa-solid fa-border-all"></i> Összes termék
+                        </button>
+                    </li>
+                    <li>
+                        <button class="filter-btn" data-filter="extinguishers">
+                            <i class="fa-solid fa-fire-extinguisher"></i> Tűzoltó készülékek
+                        </button>
+                    </li>
+                    <li>
+                        <button class="filter-btn" data-filter="signs">
+                            <i class="fa-solid fa-circle-exclamation"></i> Tűzvédelmi táblák
+                        </button>
+                    </li>
+                    <li>
+                        <button class="filter-btn" data-filter="hoses">
+                            <i class="fa-solid fa-faucet-drip"></i> Tömlők, szerelvények
+                        </button>
+                    </li>
+                    <li>
+                        <button class="filter-btn" data-filter="accessories">
+                            <i class="fa-solid fa-box-open"></i> Egyéb felszerelések
+                        </button>
+                    </li>
+                </ul>
+            </aside>
+
+            <!-- Products Panel -->
+            <div class="catalog-products">
+                <div class="products-grid" id="productsGrid">
+                    
+                    <!-- 1. Extinguisher 6kg -->
+                    <div class="product-card" data-category="extinguishers">
+                        <div class="product-icon-wrap">
+                            <span class="product-badge">Készülék</span>
+                            <i class="fa-solid fa-fire-extinguisher"></i>
+                        </div>
+                        <div class="product-info">
+                            <h4>6 kg-os ABC Porral Oltó Készülék</h4>
+                            <p class="product-desc">34A 233B C oltási teljesítménnyel, nyomásmérő órával szerelt, kiváló minőségű, OTSZ előírásoknak megfelelő, hitelesíthető készülék.</p>
+                            <div class="product-price-box">
+                                <span class="product-price-label">Tájékoztató ár:</span>
+                                <span class="product-price">12 900 Ft + ÁFA</span>
+                            </div>
+                            <a href="index.html" class="btn btn-primary product-btn"><i class="fa-solid fa-envelope"></i> Ajánlatkérés</a>
+                        </div>
+                    </div>
+
+                    <!-- 2. Extinguisher 2kg CO2 -->
+                    <div class="product-card" data-category="extinguishers">
+                        <div class="product-icon-wrap">
+                            <span class="product-badge">Készülék</span>
+                            <i class="fa-solid fa-fire-extinguisher"></i>
+                        </div>
+                        <div class="product-info">
+                            <h4>2 kg-os CO₂ Szén-dioxiddal Oltó</h4>
+                            <p class="product-desc">Elektromos tüzek, kapcsolószekrények és érzékeny informatikai eszközök oltásához. Nem hagy másodlagos oltóanyag-szennyeződést.</p>
+                            <div class="product-price-box">
+                                <span class="product-price-label">Tájékoztató ár:</span>
+                                <span class="product-price">19 500 Ft + ÁFA</span>
+                            </div>
+                            <a href="index.html" class="btn btn-primary product-btn"><i class="fa-solid fa-envelope"></i> Ajánlatkérés</a>
+                        </div>
+                    </div>
+
+                    <!-- 3. Extinguisher 9L Foam -->
+                    <div class="product-card" data-category="extinguishers">
+                        <div class="product-icon-wrap">
+                            <span class="product-badge">Készülék</span>
+                            <i class="fa-solid fa-fire-extinguisher"></i>
+                        </div>
+                        <div class="product-info">
+                            <h4>9 literes Habbal Oltó Készülék</h4>
+                            <p class="product-desc">Kifejezetten szilárd és folyékony anyagok (A és B tűzosztály) nagy hatékonyságú oltására alkalmas, prémium habbal oltó eszköz.</p>
+                            <div class="product-price-box">
+                                <span class="product-price-label">Tájékoztató ár:</span>
+                                <span class="product-price">22 000 Ft + ÁFA</span>
+                            </div>
+                            <a href="index.html" class="btn btn-primary product-btn"><i class="fa-solid fa-envelope"></i> Ajánlatkérés</a>
+                        </div>
+                    </div>
+
+                    <!-- 4. Exit Sign -->
+                    <div class="product-card" data-category="signs">
+                        <div class="product-icon-wrap">
+                            <span class="product-badge">Biztonsági jel</span>
+                            <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                        </div>
+                        <div class="product-info">
+                            <h4>Vészkijárat Utánvilágító Tábla</h4>
+                            <p class="product-desc">Kiváló minőségű, hosszan világító műanyag lapos tábla (jobbra/balra/lefelé mutató nyilakkal) menekülési útvonalak jelölésére.</p>
+                            <div class="product-price-box">
+                                <span class="product-price-label">Tájékoztató ár:</span>
+                                <span class="product-price">1 200 Ft + ÁFA</span>
+                            </div>
+                            <a href="index.html" class="btn btn-primary product-btn"><i class="fa-solid fa-envelope"></i> Ajánlatkérés</a>
+                        </div>
+                    </div>
+
+                    <!-- 5. Extinguisher Sign -->
+                    <div class="product-card" data-category="signs">
+                        <div class="product-icon-wrap">
+                            <span class="product-badge">Biztonsági jel</span>
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                        <div class="product-info">
+                            <h4>Tűzoltó Készülék Utánvilágító Tábla</h4>
+                            <p class="product-desc">A tűzvédelmi berendezés helyét megjelölő szabványos, utánvilágító biztonsági tábla. OTSZ előírás szerinti méretben.</p>
+                            <div class="product-price-box">
+                                <span class="product-price-label">Tájékoztató ár:</span>
+                                <span class="product-price">950 Ft + ÁFA</span>
+                            </div>
+                            <a href="index.html" class="btn btn-primary product-btn"><i class="fa-solid fa-envelope"></i> Ajánlatkérés</a>
+                        </div>
+                    </div>
+
+                    <!-- 6. Hose C-52 -->
+                    <div class="product-card" data-category="hoses">
+                        <div class="product-icon-wrap">
+                            <span class="product-badge">Szerelvény</span>
+                            <i class="fa-solid fa-shower"></i>
+                        </div>
+                        <div class="product-info">
+                            <h4>C-52 Tűzoltó Nyomótömlő (20m)</h4>
+                            <p class="product-desc">20 méter hosszú, C-52 méretű, szerelt nyomótömlő alumínium storz kapcsokkal. Kiválóan alkalmas fali tűzcsap szekrényekbe.</p>
+                            <div class="product-price-box">
+                                <span class="product-price-label">Tájékoztató ár:</span>
+                                <span class="product-price">14 800 Ft + ÁFA</span>
+                            </div>
+                            <a href="index.html" class="btn btn-primary product-btn"><i class="fa-solid fa-envelope"></i> Ajánlatkérés</a>
+                        </div>
+                    </div>
+
+                    <!-- 7. Nozzle D-25 -->
+                    <div class="product-card" data-category="hoses">
+                        <div class="product-icon-wrap">
+                            <span class="product-badge">Szerelvény</span>
+                            <i class="fa-solid fa-circle-dot"></i>
+                        </div>
+                        <div class="product-info">
+                            <h4>D-25 Fali Tűzcsap Sugárcső</h4>
+                            <p class="product-desc">D-25 méretű, fokozatosan nyitható/zárható és állítható sugárképű sugárcső alumínium storz kapoccsal.</p>
+                            <div class="product-price-box">
+                                <span class="product-price-label">Tájékoztató ár:</span>
+                                <span class="product-price">6 500 Ft + ÁFA</span>
+                            </div>
+                            <a href="index.html" class="btn btn-primary product-btn"><i class="fa-solid fa-envelope"></i> Ajánlatkérés</a>
+                        </div>
+                    </div>
+
+                    <!-- 8. Fire Blanket -->
+                    <div class="product-card" data-category="accessories">
+                        <div class="product-icon-wrap">
+                            <span class="product-badge">Kiegészítő</span>
+                            <i class="fa-solid fa-box-tissue"></i>
+                        </div>
+                        <div class="product-info">
+                            <h4>Tűzoltó Takaró (1.2m x 1.2m)</h4>
+                            <p class="product-desc">Falra szerelhető piros tokban elhelyezett, üvegszálas oltótakaró konyhai tüzek (égő zsiradékok) gyors és biztonságos fojtására.</p>
+                            <div class="product-price-box">
+                                <span class="product-price-label">Tájékoztató ár:</span>
+                                <span class="product-price">4 800 Ft + ÁFA</span>
+                            </div>
+                            <a href="index.html" class="btn btn-primary product-btn"><i class="fa-solid fa-envelope"></i> Ajánlatkérés</a>
+                        </div>
+                    </div>
+
+                    <!-- 9. Extinguisher Box -->
+                    <div class="product-card" data-category="accessories">
+                        <div class="product-icon-wrap">
+                            <span class="product-badge">Kiegészítő</span>
+                            <i class="fa-solid fa-box-open"></i>
+                        </div>
+                        <div class="product-info">
+                            <h4>Készüléktartó Műanyag Doboz (Kültéri)</h4>
+                            <p class="product-desc">Időjárás- és UV-álló zárható piros műanyag szekrény/doboz 6 kg-os tűzoltó készülékek gépjárműveken vagy kültéren való elhelyezésére.</p>
+                            <div class="product-price-box">
+                                <span class="product-price-label">Tájékoztató ár:</span>
+                                <span class="product-price">8 500 Ft + ÁFA</span>
+                            </div>
+                            <a href="index.html" class="btn btn-primary product-btn"><i class="fa-solid fa-envelope"></i> Ajánlatkérés</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="price-cta" style="margin-top: 60px;">
+            <h3>Nem találja a keresett felszerelést?</h3>
+            <p>Tűzvédelmi szakáruházunk és műhelyünk a piacon elérhető szinte minden eszközt, alkatrészt be tud szerezni vagy egyedileg legyártani rövid határidővel.</p>
+            <a href="index.html" class="btn btn-primary"><i class="fa-solid fa-phone"></i> Hívjon minket ajánlatért!</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                Piroforán Kft.
+            </div>
+            <p>&copy; 2026 Feigl Gergő & Piroforán Kft. Minden jog fenntartva.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Filtering Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const productCards = document.querySelectorAll('.product-card');
+
+            // Filtering Function
+            const filterProducts = (category) => {
+                // Update active button classes
+                filterButtons.forEach(btn => {
+                    if (btn.getAttribute('data-filter') === category) {
+                        btn.classList.add('active');
+                    } else {
+                        btn.classList.remove('active');
+                    }
+                });
+
+                // Show/Hide cards
+                productCards.forEach(card => {
+                    const cardCat = card.getAttribute('data-category');
+                    if (category === 'all' || cardCat === category) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            };
+
+            // Set up click listeners for buttons
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const category = btn.getAttribute('data-filter');
+                    filterProducts(category);
+                    
+                    // Update URL hash/query without page reload
+                    const url = new URL(window.location);
+                    url.searchParams.set('cat', category);
+                    window.history.pushState({}, '', url);
+                });
+            });
+
+            // Read category from URL query parameter (e.g. ?cat=extinguishers)
+            const params = new URLSearchParams(window.location.search);
+            const currentCat = params.get('cat');
+            if (currentCat) {
+                filterProducts(currentCat);
+            }
+        });
+    </script>
+</body>
+
+</html>
